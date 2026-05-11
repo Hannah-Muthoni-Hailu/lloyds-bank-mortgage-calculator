@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.329), rgba(0, 0, 0, 0.774)), url('./assets/hero.png');
+    height: fit-content;
+    font-family: "Hepta Slab", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.heroButton {
+    font-weight: 500;
+    color: black;
+    background-color: #5CD064;
+    border: none;
+    border-radius: 15px;
+    margin-right: 10px;
+    width: 250px;
+    height: 40px;
+}
+
+.toolTip {
+    background-color: white;
+    color: black;
+    width: 50%;
+    margin: 10px 0px 10px 30px;
+    border: 1px solid black;
+    padding: 1px 10px;
+}
+
+@media (min-width: 600px) {
+    .toolTip {
+        position: absolute;
+    }
+}
